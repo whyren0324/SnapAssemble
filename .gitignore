@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Environment & secrets
+.env
+.env.*
+
+# Render outputs & temporary media
+out/
+out_*/
+*_out/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.ogg
+*.blend
+*.blend1
+*.car_meta.json
+params.json
+
+# Personal test models & legacy scripts
+3wheel.glb
+3_Wheel/
+car_test
+render_assembly.py
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
