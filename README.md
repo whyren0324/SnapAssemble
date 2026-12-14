@@ -10,6 +10,16 @@
 
 ---
 
+## Showcase
+
+| Desktop GUI & 3D Part Picker | Beat-Synced Short Output (GPU Direct) |
+| :---: | :---: |
+| ![SnapAssemble Desktop UI](docs/media/ui_preview.png) | <img src="docs/media/demo.gif" width="260" alt="SnapAssemble GPU Short Demo" /> |
+
+> **Full Video with Wooden ASMR Audio**: [Download / Watch `SnapAssemble_demo_short.mp4` (540×960, 30fps, rendered in 4.94s on RTX 4060)](https://github.com/whyren0324/SnapAssemble/releases/download/v0.1.0/SnapAssemble_demo_short.mp4)
+
+---
+
 ## Why SnapAssemble?
 
 Traditional 3D assembly animations require opening heavy DCC tools like Blender and waiting 30+ minutes for offline rendering. **SnapAssemble** replaces that bottleneck with a dedicated **OpenGL 3.3 Core + FFmpeg NVENC** pipeline that renders complete 1080p/720p assembly videos directly on your GPU (~100x faster than Blender EEVEE), complete with music beat synchronization and procedural wooden ASMR sound effects.

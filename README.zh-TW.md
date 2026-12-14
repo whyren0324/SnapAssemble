@@ -10,6 +10,16 @@
 
 ---
 
+## 效果展示
+
+| 桌面操作介面與 3D 零件標記預覽 | GPU 直出音樂卡點 Short 成品 |
+| :---: | :---: |
+| ![SnapAssemble 桌面介面](docs/media/ui_preview.png) | <img src="docs/media/demo.gif" width="260" alt="SnapAssemble GPU 算圖預覽" /> |
+
+> **含木質 ASMR 音效完整影片**：[觀看 / 下載 `SnapAssemble_demo_short.mp4`（540×960 / 30fps，RTX 4060 實測 4.94 秒算圖編碼完成）](https://github.com/whyren0324/SnapAssemble/releases/download/v0.1.0/SnapAssemble_demo_short.mp4)
+
+---
+
 ## 為什麼選擇 SnapAssemble？
 
 傳統 3D 組裝展示動畫需要開啟笨重的 Blender，並等待動輒 30 分鐘以上的離線算圖。**SnapAssemble** 以獨立的 **OpenGL 3.3 Core（ModernGL）+ FFmpeg NVENC** 管線取代這道瓶頸，直接透過 GPU 算圖並串流壓片（相較 Blender EEVEE 約可達百倍加速），同時內建音樂 BPM 卡點導演與木質 ASMR 音效合成。
